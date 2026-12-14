@@ -1,9 +1,5 @@
 # monkeypatch-examples
 
-[![Release](https://img.shields.io/github/v/release/arwedus/monkeypatch-examples)](https://img.shields.io/github/v/release/arwedus/monkeypatch-examples)
-[![Build status](https://img.shields.io/github/actions/workflow/status/arwedus/monkeypatch-examples/main.yml?branch=main)](https://github.com/arwedus/monkeypatch-examples/actions/workflows/main.yml?query=branch%3Amain)
-[![codecov](https://codecov.io/gh/arwedus/monkeypatch-examples/branch/main/graph/badge.svg)](https://codecov.io/gh/arwedus/monkeypatch-examples)
-[![Commit activity](https://img.shields.io/github/commit-activity/m/arwedus/monkeypatch-examples)](https://img.shields.io/github/commit-activity/m/arwedus/monkeypatch-examples)
 [![License](https://img.shields.io/github/license/arwedus/monkeypatch-examples)](https://img.shields.io/github/license/arwedus/monkeypatch-examples)
 
 Example Python project for applying monkey patches
@@ -56,9 +52,7 @@ git push origin main
 You are now ready to start development on your project!
 The CI/CD pipeline will be triggered when you open a pull request, merge to main, or when you create a new release.
 
-To finalize the set-up for publishing to PyPI, see [here](https://fpgmaas.github.io/cookiecutter-uv/features/publishing/#set-up-for-pypi).
 For activating the automatic documentation with MkDocs, see [here](https://fpgmaas.github.io/cookiecutter-uv/features/mkdocs/#enabling-the-documentation-on-github).
-To enable the code coverage reports, see [here](https://fpgmaas.github.io/cookiecutter-uv/features/codecov/).
 
 ## Releasing a new version
 
